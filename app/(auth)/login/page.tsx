@@ -1,0 +1,9 @@
+import React from 'react'
+
+export default function Login() {
+  return (
+    <div className="flex min-h-screen flex-col bg-zinc-50 font-sans dark:bg-black">
+      login
+    </div>
+  );
+}
